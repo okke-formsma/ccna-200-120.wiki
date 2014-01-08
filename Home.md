@@ -1,0 +1,1 @@
+Welcome to the ccna-200-120 wiki!
