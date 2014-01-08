@@ -13,8 +13,8 @@ OSI layers ("**A**ll **P**eople **Seem** to **N**eed **D**ata **P**rocessing")
 * Session   [http?]
 * Transport [tcp/udp]
 * Network   [routing / locations / addressing ]
-* Data Link [photonic layer?]
-* Physical  [fiber]
+* Data Link [switches / photonic layer?]
+* Physical  [hubs]
 
 Connection-oriented services (in the transport layer) support:
 * Virtual circuit established (three-way handshake)
@@ -32,3 +32,8 @@ Data link layer:
 * Error notification
 * Network topology (unique identification of devices)
 * Two subs: Mac (Media Access Control) / LLC (Logical Link Control)
+* Transparent bridging: only retransmitting to the right network segment (switch port)
+
+Physical layer:
+* Transmission of bits
+* Hubs
