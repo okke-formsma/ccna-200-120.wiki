@@ -1,5 +1,7 @@
-# 2.1
+## 2.1
 
+
+### 2.1.1
 ```
 192.168.10.15 in binary
 192 = 128 + 64 = 11000000
@@ -20,7 +22,7 @@
 99 = 64 + 32 + 2 + 1 = 01100011
 ```
 
-# 2.2
+### 2.1.2
 ```
 11001100.00110011.10101010.01010101 in decimal
 128+64+8+4 = 204
@@ -30,3 +32,28 @@
 
 enough of this !
 ```
+
+## 2.2
+1. Jam informs collision occurred
+1. Collision invokes random backoff
+1. Each device stops transmitting 
+1. All hosts have equal priority after their timer has expired
+
+## 2.3
+1. cross
+2. straight
+3. straight ------- cross
+4. cross
+5. cross ------- straight
+6. cross
+7. cross
+8. rolled
+
+## 2.4
+1. user info to data
+1. data to segments
+1. segments to packets
+1. packets to frames
+1. frames to bits
+
+
