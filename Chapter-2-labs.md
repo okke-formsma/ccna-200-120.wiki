@@ -74,11 +74,11 @@ enough of this !
 4. A? (none?) --- A
 5. D ----- B
 6. ```
-10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-T 802.3z, 1000Base-TX 802.3ab
-(faster -> higher number?)
------ switch TX and T ==> 
-10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-TX 802.3z, 1000Base-T 802.3ab
-(faster -> higher number?)
+   10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-T 802.3z, 1000Base-TX 802.3ab
+   (faster -> higher number?)
+   ----- switch TX and T ==> 
+   10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-TX 802.3z, 1000Base-T 802.3ab   
+   (faster -> higher number?)
 ```
 7. B
 8. B
