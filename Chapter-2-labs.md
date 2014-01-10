@@ -57,3 +57,30 @@ enough of this !
 1. frames to bits
 
 
+# Review
+1. ? D OUI = organizationally unique identifier
+2. A backoff
+3. A hub
+4. B
+5. B
+6. D?
+7. A, C ---------- D
+8. B ------- B C
+9. B
+0. ? ---- D
+1. ? --- D U/L = universal / local bit for mac address
+2. B 
+3. B? (none?) --- B
+4. A? (none?) --- A
+5. D ----- B
+6. ```
+10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-T 802.3z, 1000Base-TX 802.3ab
+(faster -> higher number?)
+----- switch TX and T ==> 
+10 Base T -> 802.3, 100Base-Tx -> IEEE 802.3u, 1000Base-TX 802.3z, 1000Base-T 802.3ab
+(faster -> higher number?)
+```
+7. B
+8. B
+9. A
+0. A
