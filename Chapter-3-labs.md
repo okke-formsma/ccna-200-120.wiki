@@ -28,3 +28,26 @@
 5. TFTP: PA 
 6. SMTP: ? --- PA
 7. LPD: ? --- PA
+
+# Review questions
+1. C
+2. B
+3. C
+4. B
+5. EDC ? ---- ACD
+6. C
+7. A, B
+8. B
+9. 1948?  ---- 1918
+0. E, ?? --- BDE
+1. C
+2. C
+3. C
+4. A
+5. C
+6. C, D, E -- CE (check the class B range: 172.16 - 172.31
+7. D --- B 
+8. B, C
+9. C
+0.DHCPDiscover, DHCPOffer, DHCPRequest, DHCPAck
+
