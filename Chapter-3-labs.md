@@ -11,20 +11,20 @@
 10. 0-F? ---- 0through 9 and A-F. (same)
 
 ## 3.2
-1. Internet
-2. Process/Application
-3. PA
-4. PA
-5. PA
-6. ?
-7. PA
-8. ?
-9. PA
-0. same as 8
-1. PA
-2. Internet
-3. same as 6
-4. ?
-5. PA
-6. ?
-7. ?
+1. IP: Internet
+2. Telnet: Process/Application
+3. FTP: PA
+4. SNMP: PA
+5. DNS: PA
+6. ARP: ? --- internet
+7. DHCP/BootP: PA
+8. TCP: ? --- host to host
+9. X window: PA
+0. UDP: same as TCP --- host to host
+1. NFS: PA
+2. ICMP: Internet
+3. RARP: same as ARP --- internet
+4. Proxy ARP: --- internet
+5. TFTP: PA 
+6. SMTP: ? --- PA
+7. LPD: ? --- PA
