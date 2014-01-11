@@ -50,5 +50,45 @@ Notice: no IP, no mac, ...! Made reliable through sequencing, acknowledgements a
 * Checksum
 * Data
 
-##Internet level
+## Internet level
 ### Internet Protocol (IP)
+* Version
+* Header length
+* Priority and Type of Service
+* Length
+* Identification (used for fragmenting)
+* Flags (used in fragmenting)
+* Fragmented offset
+* Time to live (TTL)
+* Protocol (1 for ICMP, 6 for TCP, 17 for UDP)
+* Header checksum
+* Source IP
+* Destination IP
+* Options
+* Data
+
+### Internet Control Message Protocol (ICMP)
+* Used for network information and troubleshooting (echo, messaging, etc)
+* Encapsulated in IP packet.
+
+### Address Resolution Protocol (ARP)
+* finds hardware address for an IP
+
+# Addressing
+all 0's is local
+
+all 1's is global
+
+"network address"."node address":
+
+### Class A
+* Network address: 0xxxxxxx
+* Private: 10
+
+### Class B:
+* Network address: 10xxxxxx.xxxxxxx
+* Private: 172.16 through 172.31
+
+### Class C:
+* Network address: 110xxxxx.xxxxxxxx.xxxxxxxx
+* Private: 192.168.0 through 192.168.255
