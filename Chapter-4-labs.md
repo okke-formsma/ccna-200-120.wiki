@@ -5,9 +5,9 @@
 * Valid host range: 192.168.100.2.25 - 192.168.100.26
 
 ### 2. 192.168.100.37/28
-* Subnet: 192.168.100.16
-* Broadcast address: 192.168.100.31
-* Valid host range: 192.168.100.17 - 30
+* Subnet: 192.168.100.32
+* Broadcast address: 192.168.100.63
+* Valid host range: 192.168.100.33 - 62
 
 ### 3. 192.168.100.66/27
 * Subnet: 192.168.100.0
