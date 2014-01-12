@@ -1,0 +1,43 @@
+## 4.1 
+### 1. 192.168.100.2.5/30
+* Subnet: 192.168.100.2.4
+* Broadcast address: 192.168.100.2.7
+* Valid host range: 192.168.100.2.5 - 192.168.100.2.6
+
+### 2. 192.168.100.37/28
+* Subnet: 192.168.100.16
+* Broadcast address: 192.168.100.31
+* Valid host range: 192.168.100.17 - 30
+
+### 3. 192.168.100.66/27
+* Subnet: 192.168.100.0
+* Broadcast address: 192.168.100.31
+* Range: 192.168.100.1 - 30
+
+### 4. 192.168.100.17/29
+* Subnet: 192.168.100.16
+* Broadcast: 192.168.100.31
+* Range: 192.168.100.17 - 30
+
+### 5. 192.168.100.99/26
+* Subnet: 192.168.100.64
+* Broadcast: 192.168.100.127
+* Range: 192.168.100.65 - 126
+
+### 6. 192.168.100.99/25
+* Subnet: 192.168.100.0
+* Broadcast: 192.168.100.127
+* Range: 192.168.100.1 - 126
+
+### 7. 29 subnets on class B
+For 32 subnets we need 5 subnet bits. Class B has /16 base, so we can use subnet /21. Mask = 255.255.248.0
+128 + 64 + 32 + 16 + 8 = 192+32 = 224 + 16 + 8 = 240 + 8 = 248.
+
+### 8. Broadcast of 192.168.192.10/29
+block size = 8. So, subnet is 192.168.192.8. Broadcast for that address is 192.168.192.15.
+
+### 9. Hosts in a Class C /29 mask
+block size = 8. Minus 2 = 6 hosts.
+
+### 10. Subnet for host 10.16.3.65/23
+/23 = 255.255.254.0. Subnet 10.16.0.0
