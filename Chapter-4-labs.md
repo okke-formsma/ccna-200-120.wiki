@@ -52,4 +52,4 @@ block size = 8. So, subnet is 192.168.192.8. Broadcast for that address is 192.1
 block size = 8. Minus 2 = 6 hosts.
 
 ### 10. Subnet for host 10.16.3.65/23
-/23 = 255.255.254.0. Subnet 10.16.0.0
+/23 = 255.255.254.0. Subnet 10.16.2.0
