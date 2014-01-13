@@ -60,7 +60,7 @@ block size = 8. Minus 2 = 6 hosts.
 2. D
 3. C
 4. F
-5. A, B
+5. A, B ----- B, D
 6. D
 7. D
 8. C
@@ -74,5 +74,5 @@ block size = 8. Minus 2 = 6 hosts.
 6. C
 7. E
 8. E
-9. B, C
+9. B, C ---- D, E
 0. C
