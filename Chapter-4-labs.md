@@ -1,3 +1,4 @@
+# Labs
 ## 4.1 
 ### 1. 192.168.100.25/30
 * Block size: 2^2 = 4
@@ -53,3 +54,25 @@ block size = 8. Minus 2 = 6 hosts.
 
 ### 10. Subnet for host 10.16.3.65/23
 /23 = 255.255.254.0. Subnet 10.16.2.0
+
+# Review questions
+1. D
+2. D
+3. C
+4. F
+5. A, B
+6. D
+7. D
+8. C
+9. A
+0. C
+1. A
+2. B
+3. C
+4. A
+5. A
+6. C
+7. E
+8. E
+9. B, C
+0. C
