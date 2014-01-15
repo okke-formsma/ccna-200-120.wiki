@@ -1,0 +1,54 @@
+## Router and switch boot sequence
+1. POST initializes hardware (ROM)
+2. Bootstrap (ROM) loads IOS (flash)
+3. IOS loads startup-config from NVRAM
+4. Run startup-config as running-config, or do carrier detect (CD) or start setup config
+
+* Verifying: `show running-config` or `show startup-config`
+* Copy config: `copy running-config startup-config`
+* Backing up: `copy startup-config tftp` or `copy running-config tftp`
+* Restore: `copy tftp running-config`
+* Erase: `erase startup-config`, then `reload`
+
+## DHCP
+* Network and mask for each LAN
+* Reserved addresses
+* Default router for each LAN
+* DNS address
+
+```
+s(config)#ip dhcp excluded-address 192.168.10.1 192.168.10.10
+s(config)#ip dhcp pool Sales_Wireless
+s(dhcp-config)#network 192.168.10.0 255.255.255.0
+s(dhcp-config)#dns-server 4.4.4.4
+s(dhcp-config)#lease 3 12 15
+```
+
+### DHCP relay
+Configure a router to forward DHCP requests as unicast:
+
+```
+Router#config t
+Router(config)#interface fa0/0
+Router(config-if)#ip helper-address 10.10.10.254 #<= DHCP server
+```
+
+### Dynamic Host Configuration Protocol (DHCP) troubleshooting
+* `show ip dhcp binding` list of leases
+* `show ip dhcp pool [poolname]` ip addresses and statistics 
+* `show ip dhcp server statistics` lots of stats
+* `show ip dhcp conflict` any conflicts
+
+## Syslog
+Setup logging to remote host:
+```
+s(config)#logging host 172.16.10.1
+s(config)#service timestamps log datetime msec
+```
+
+## Network Time Protocol (NTP)
+* client: `ntp server 172.16.10.1 version 4`
+* server: `ntp master`
+* check: `sh ntp status` and `sh ntp associations`
+
+## Cisco Discovery Protocol (CDP)
