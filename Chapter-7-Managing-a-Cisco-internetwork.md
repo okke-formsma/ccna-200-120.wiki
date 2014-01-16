@@ -57,3 +57,6 @@ s(config)#service timestamps log datetime msec
 * show neighbors: `show cdp neighbors`
 * more info `show cdp neighbors details` (same as `show cdp entry *`)
 
+## Link Layer Discovery Protocol (LLDP)
+Like CDP, but IEEE: 802.1AB. LLDP and LLDP-MED (for voice) are incompatible.
+
