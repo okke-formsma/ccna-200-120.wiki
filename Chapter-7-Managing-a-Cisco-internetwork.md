@@ -52,3 +52,8 @@ s(config)#service timestamps log datetime msec
 * check: `sh ntp status` and `sh ntp associations`
 
 ## Cisco Discovery Protocol (CDP)
+* enable: `cdp run`
+* disable: `no cdp run`
+* show neighbors: `show cdp neighbors`
+* more info `show cdp neighbors details` (same as `show cdp entry *`)
+
