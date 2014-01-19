@@ -11,13 +11,36 @@
 0. `show ntp` --- `show ntp status`
 
 # 7.2 Router memory
-1. RAM
+1. RAM --- flash
 2. ROM
-3. RAM
-4. ROM
-5. flash
-6. DRAM
-7. RAM?
-8. ?
-9. flash
-0. DRAM
+3. RAM --- NVRAM
+4. ROM --- RAM
+5. flash --- RAM
+6. DRAM --- RAM
+7. RAM? --- ROM
+8. ? --- ROM
+9. flash --- RAM
+0. DRAM --- RAM
+
+
+# Review questions
+1. B
+2. A ------ C
+3. B
+4. A, B, D (not sure about D) ---- C
+5. C ----- D
+6. B ------ C 
+7. C
+8. D ---- C
+9. C
+0. A, B, C ---- C
+1. D
+2. B, D
+3. A, D, 
+4. A, C, D ----- ABD
+5. D
+6. C (because D)
+7. `terminal monitor`
+8. A, D?, E ---- E
+9. D
+0. B----- BD
