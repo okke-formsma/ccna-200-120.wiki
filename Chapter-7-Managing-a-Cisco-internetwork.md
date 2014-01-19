@@ -11,6 +11,7 @@
 * Erase: `erase startup-config`, then `reload`
 
 ## DHCP
+Required settings:
 * Network and mask for each LAN
 * Reserved addresses
 * Default router for each LAN
@@ -60,3 +61,17 @@ s(config)#service timestamps log datetime msec
 ## Link Layer Discovery Protocol (LLDP)
 Like CDP, but IEEE: 802.1AB. LLDP and LLDP-MED (for voice) are incompatible.
 
+## Telnet
+* list open sessions `sh session`
+* disconnect session `disconnect 2`
+
+# Host table & dns resolution on router
+* create entry `ip host <host_name> [tcp_port_number] <ip_address>
+* delete `no ip host <host_name>
+* list `show hosts`
+* enable dns resolution on router`ip domain-lookup`, `ip name-server 4.4.4.4`, `ip domain-name formsma.nl`
+
+# Debugging
+* Enable: `debug ...`
+* disable: `no debug all` or `un[debug] all`
+* `sh processes`
