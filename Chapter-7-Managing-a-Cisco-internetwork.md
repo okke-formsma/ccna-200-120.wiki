@@ -75,3 +75,4 @@ Like CDP, but IEEE: 802.1AB. LLDP and LLDP-MED (for voice) are incompatible.
 * Enable: `debug ...`
 * disable: `no debug all` or `un[debug] all`
 * `sh processes`
+* `terminal monitor` to enable debug messages for telnet.
