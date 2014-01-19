@@ -10,3 +10,14 @@
 9. `ntp server <ip> version 4`
 0. `show ntp` --- `show ntp status`
 
+# 7.2 Router memory
+1. RAM
+2. ROM
+3. RAM
+4. ROM
+5. flash
+6. DRAM
+7. RAM?
+8. ?
+9. flash
+0. DRAM
