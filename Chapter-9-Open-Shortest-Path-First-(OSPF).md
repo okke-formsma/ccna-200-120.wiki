@@ -9,8 +9,11 @@
 R#config t
 R(config)#router ospf [process ID]
 #(config-router)#network 10.0.0.0 0.255.255.255 area [area-id]
+#(config-router)#network [ip] [wildcard mask] area [area-id]
 ```
-
+* selects all interfaces matching the network + wildcard.
 * Process ID ranges from 1 through 65,535
-* Area id 1 through 4.2 billion
+* Area id 1 through 4.2 billion (can be expressed like an ip)
+* Not a subnet-id, but a wildcard match!
+
 
