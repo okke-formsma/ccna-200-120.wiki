@@ -13,6 +13,9 @@ S(config-if)#switchport port-security violation restrict
 S(config-if)#switchport port-security mac-address aa.bb.cc.dd.ee.ff
 ```
 
+```
+show port-security int f0/3
+```
 # catalyst switches
 page 438 & 439 config
 
