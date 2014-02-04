@@ -7,22 +7,22 @@
 
 # Review questions
 1. A
-2. ?
+2. ? -- `mac address-table static aaaa.bbbb.cccc vlan 1 int fa0/7`
 3. B, D, E
 4. sh mac address-table
-5. --- bad question (missing targets?)
+5. --- 3 switch fucntions: loop avoidance, address learning, forward/filter decisions
 6. A, D
-7. port-security limit 2
+7. port-security limit 2 --- `switchport port-security maximum 2`
 8. B
 9. B
 10. A
-11. D?
+11. B,C
 12. STP
-13. ? (the command sets the management subnet to something different from 1)
+13. ? -- `ip default-gateway`
 14. C
-15. A?
-16. ?
-17. C&D?
-18. A
+15. A? --- B 
+16. ? `switchport port-security mac-address sticky`
+17. C&D? --- B, D
+18. A --- D
 19. D
-20. `switchport port-security violation disable`
+20. --- `switchport port-security violation shutdown`
