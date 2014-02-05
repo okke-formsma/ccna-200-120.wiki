@@ -30,6 +30,7 @@ S(config)#int fa0/3
 S(config-if)#switchport mode access
 S(config-if)#switchport access vlan 3
 ```
+
 Trunking
 ```
 S(config)#int range f0/15-18
@@ -37,10 +38,17 @@ S(config-if-range)#switchport trunk encapsulation dot1q
 S(config-if-range)#switchport mode trunk 
 S(config-if-range)#switchport nonegotiate
 ```
+
 Remove vlan from trunk
 ```
 S(config)#int range f0/15-18
 S(config-if-range)#switchport trunk allowed vlan remove 4,6,12-15
 ```
+
 Change native vlan
 `switchport trunk native vlan 4`
+
+Configure subinterfaces on router
+```
+R(config)#int f0/0.1
+R(config-subif)#encapsulation dot1Q
