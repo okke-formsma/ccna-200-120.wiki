@@ -48,7 +48,7 @@ S(config-if-range)#switchport trunk allowed vlan remove 4,6,12-15
 Change native vlan
 `switchport trunk native vlan 4`
 
-Configure router for vlan routing
+# Configure router for vlan routing
 ```
 R(config)#int fa0/0
 R(config-if)#ip address 192.168.10.1 255.255.255.240
