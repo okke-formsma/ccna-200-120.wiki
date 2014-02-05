@@ -12,7 +12,7 @@
 * Switchted Virtual Interface (IVR) does this within a switch
 
 # Dynamic Trunk Protocol (DTP)
-* Cisco protocol for trunking automatically
+* Cisco protocol for trunking automatically, picks between dot1q or ISL.
 * `show interfaces trunk`
 
 # Commands
@@ -20,6 +20,7 @@
 * Name vlan `name xxx`
 * Show access ports `sh vlan`
 * Show port info `sh interfaces fastEthernet 0/15 switchport`
+* Show port info `sh interfaces fastEthernet 0/15 trunk`
 
 ## configuring switch ports
 Access port
@@ -34,4 +35,12 @@ Trunking
 S(config)#int range f0/15-18
 S(config-if-range)#switchport trunk encapsulation dot1q
 S(config-if-range)#switchport mode trunk 
+S(config-if-range)#switchport nonegotiate
 ```
+Remove vlan from trunk
+```
+S(config)#int range f0/15-18
+S(config-if-range)#switchport trunk allowed vlan remove 4,6,12-15
+```
+Change native vlan
+`switchport trunk native vlan 4`
