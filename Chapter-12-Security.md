@@ -12,4 +12,9 @@ On border routers:
 ## Standard access lists
 * range 1-99 and 1300-1999
 
-`R(config)#access-list 10 deny 172.16.24.0 0.0.3.255` blocks from 172.16.24.0 through 172.16.27.255
+block 172.16.24.0 through 172.16.27.255 outgoing from 0/1
+```
+R(config)#access-list 10 deny 172.16.24.0 0.0.3.255
+R(config)#int fa0/1
+R(config-if)#ip access-group 10 out
+```
