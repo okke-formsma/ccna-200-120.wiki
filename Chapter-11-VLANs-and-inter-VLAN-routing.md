@@ -69,3 +69,12 @@ R(config-subif)#int f0/0.3
 R(config-subif)#encapsulation dot1q 3
 R(config-subif)#ip address 192.168.10.33 255.255.255.240
 ```
+
+## Configure IVR in multilayer switch
+```
+ip routing
+int vlan 10
+ ip address 192.168.10.1 255.255.255.0
+int vlan 20
+ ip address 192.168.20.1 255.255.255.0
+```
