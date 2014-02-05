@@ -48,7 +48,15 @@ S(config-if-range)#switchport trunk allowed vlan remove 4,6,12-15
 Change native vlan
 `switchport trunk native vlan 4`
 
-Configure subinterfaces on router
+Configure router for vlan routing
 ```
-R(config)#int f0/0.1
-R(config-subif)#encapsulation dot1Q
+R(config)#int fa0/0
+R(config-if)#ip address 192.168.10.1 255.255.255.240
+R(config-if)#no shutdown
+R(config-if)#int f0/0.2
+R(config-subif)#encapsulation dot1q 2
+R(config-subif)#ip address 192.168.10.17 255.255.255.240
+R(config-subif)#int f0/0.3
+R(config-subif)#encapsulation dot1q 3
+R(config-subif)#ip address 192.168.10.33 255.255.255.240
+```
