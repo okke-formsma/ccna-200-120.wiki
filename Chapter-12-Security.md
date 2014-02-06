@@ -31,3 +31,12 @@ R(config)#access-list 100 permit ip any any
 ...
 R(config-if)#ip access-group 110 out
 ```
+
+## Named access list
+* start with `ip access-list`!
+
+```
+R(config)#ip access-list standard FinanceLAN
+R(config-std-nacl)#deny 172.16.40.0 0.0.0.255
+R(config-std-nacl)#permit any
+```
