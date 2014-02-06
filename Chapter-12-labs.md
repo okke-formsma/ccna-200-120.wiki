@@ -27,7 +27,7 @@
 14. C
 15. B
 16. D
-17. D
-18. D
+17. D --- `access-class` for vty!
+18. D --- 1 access list per l3 protocol... ?!
 19. C
 20. C
