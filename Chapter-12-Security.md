@@ -23,9 +23,9 @@ R(config-if)#ip access-group 10 out
 * range 100-199 and 2000-2699
 
 ```
+R(config)#access-list 110 remark Block TCP on port 3 to Bob
 R(config)#access-list 110 deny tcp any host 172.16.30.2 eq 3 
 R(config)#access-list 110 deny tcp any 172.16.30.2 0.0.0.0 eq 3 #same
-R(config)#access-list 110 deny tcp any host 172.16.30.2 eq 3 log #for logging
 #always add the following line; last line is always deny all!
 R(config)#access-list 100 permit ip any any
 ...
