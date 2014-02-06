@@ -2,6 +2,8 @@
 
 * *Standard access list*: filter on source address. 
 * *Extended access list*: filter on many layer3 and layer4 header fields
+* *Named access list*: Can be both, with a name.
+* Only two access lists per interface: one incoming, one outgoing
 
 On border routers:
 * Deny source addresses from internal networks
@@ -40,3 +42,10 @@ R(config)#ip access-list standard FinanceLAN
 R(config-std-nacl)#deny 172.16.40.0 0.0.0.255
 R(config-std-nacl)#permit any
 ```
+
+Add a line after `show access-list`
+```
+ip access-list standard FinanceLAN
+11 deny udp any host 172.16.30.5 eq 69
+```
+
