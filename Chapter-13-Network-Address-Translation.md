@@ -27,3 +27,8 @@ interface Serial0
 access-list 1 permit 10.1.1.0 0.0.0.255
 !
 ```
+
+## Verifications
+`show ip nat translations`
+`debug ip nat`
+
