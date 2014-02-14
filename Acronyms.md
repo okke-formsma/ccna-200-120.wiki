@@ -5,6 +5,7 @@
 
 * IP Internet Protocol
 
+* NDP Neighbor Discovery Protocol
 * NA Neighbor Advertisement
 * NS Neighbor Solicitation
 * RA Router Advertisement
