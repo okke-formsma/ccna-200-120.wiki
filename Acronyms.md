@@ -1,0 +1,19 @@
+* RIP Routing Information Protocol
+* OSPF Open Shortest Path First
+* AD administrative distance
+* RID router ID
+
+* IP Internet Protocol
+
+* NA Neighbor Advertisement
+* NS Neighbor Solicitation
+* RA Router Advertisement
+* RS Router Solicitation
+* DAD Duplicate Address Detection
+* EUI-64 
+
+* ICMP 
+* DHCP
+* NAT Native Address Translation
+
+* EIGRP Enhanced Interior Gateway Routing Protocol
