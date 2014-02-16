@@ -18,3 +18,6 @@
 * NAT Native Address Translation
 
 * EIGRP Enhanced Interior Gateway Routing Protocol
+
+* STP Spanning Tree Protocol
+* STA Spanning Tree Algorithm
