@@ -6,6 +6,7 @@
 * IEEE 802.1w Rapid Spanning Tree Protocol - fast convergence times
 * Rapid PVST+ - fast and per-vlan
 
+# Some words
 * *Root Bridge* bridge with lowest ID.
 * *Non root bridge* all other bridges
 * *BPDU* Bridge Protocol Data Unit, STP messages
@@ -38,6 +39,31 @@
 3. Lowest port priority (manual)
 4. Lowest port number
 
-# Verifying STP
-* `show spanning tree [vlan 1]`
-* 
+# Commands
+* `show spanning-tree [vlan 1]`
+* `spanning-tree [vlan 1] [priority 16384]`
+* `spanning-tree mode rapid-pvst`
+
+# PortFast
+* Makes STP much faster on these ports (from blocking to forwarding)
+* `S(config)#spanning-tree portfast default` sets all non-trunk ports to portfast
+* `S(config-if)#spanning-tree portfast` sets one interface to portfast
+* Always enable BPDU guard. This disables the port if a BPDU packet is received.
+* `S(config)#spanning-tree portfast bpduguard default`
+* `S(config-if)#spanning-tree bpduguard enable`
+
+# Etherchannel
+* Cisco's version: Port Aggregation Protocol (PAgP)
+* IEEE 802.3ad: Link Aggregation Control Protocol (LACP)
+* All ports in the trunk must be configured the same
+```
+S(config)#int range g0/1 - 2
+S(config-if-range)#switchport trunk encapsulation dot1q
+S(config-if-range)#switchport mode trunk
+S(config-if-range)#channel-group 1 mode active
+S(config)#int port-channel 1
+S(config-if)#switchport trunk encapsulation dot1q
+S(config-if)#switchport mode trunk
+S(config-if)#switchport trunk allowed vlan 1,2,3
+```
+* `show etherchannel port-channel`
