@@ -31,9 +31,12 @@ Bit | Desc
 14 | IP broadcasts do not have net numbers
 15 | enable diagnostics and ignore NVRAM
 
-* Default: 0x2102
-* Password recovery: 0x2142
-* Mini-IOS: 0x2101 (from rom)
+* rommon: 0x2100
+* Mini-IOS: 0x2101 
+* Default (NVRAM): 0x2102
+* Password recovery: 0x2142 (doesn't load config)
+
+
 
 
 ```
