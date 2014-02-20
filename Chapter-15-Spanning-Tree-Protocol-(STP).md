@@ -53,9 +53,9 @@
 * `S(config-if)#spanning-tree bpduguard enable`
 
 # Etherchannel
-* Cisco's version: Port Aggregation Protocol (PAgP)
-* IEEE 802.3ad: Link Aggregation Control Protocol (LACP)
-* All ports in the trunk must be configured the same
+* Cisco's version: Port Aggregation Protocol (PAgP) (auto/desirable modes)
+* IEEE 802.3ad: Link Aggregation Control Protocol (LACP) (passive/active modes)
+* All ports in the trunk must be configured the same 
 ```
 S(config)#int range g0/1 - 2
 S(config-if-range)#switchport trunk encapsulation dot1q
