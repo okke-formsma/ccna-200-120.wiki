@@ -1,6 +1,7 @@
 #Components
 
 | Component | Description | 
+| --- | --- |
 | Bootstrap | Boot router, load IOS | 
 | POST | Check hardware & identify interfaces | 
 | ROM Monitor | manufacturing, testing, troubleshooting | 
