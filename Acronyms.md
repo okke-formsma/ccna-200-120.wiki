@@ -13,11 +13,17 @@
 * DAD Duplicate Address Detection
 * EUI-64 
 
-* ICMP 
-* DHCP
+* DHCP Dynamic Host Configuration Protocol
 * NAT Native Address Translation
 
 * EIGRP Enhanced Interior Gateway Routing Protocol
 
 * STP Spanning Tree Protocol
 * STA Spanning Tree Algorithm
+
+* ICMP Internet Control Message Protocol
+* IGMP Internet Group Management Protocol (multicast ipv4)
+
+* DTP Dynamic Trunking Protocol
+
+* CDP Cisco Discovery Protocol
