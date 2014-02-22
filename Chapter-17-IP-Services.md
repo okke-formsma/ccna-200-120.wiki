@@ -42,14 +42,14 @@ service timestamps log datetime msec
 logging trap warnings
 ```
 
-0. Emergencies
-1. Alerts
-2. Critical
-3. Errors
-4. Warnings
-5. Notifications
-6. Informational
-7. Debugging
+* 0. Emergencies
+* 1. Alerts
+* 2. Critical
+* 3. Errors
+* 4. Warnings
+* 5. Notifications
+* 6. Informational
+* 7. Debugging
 
 # Simple Network Management Protocol (SNMP)
 * Gathers data from devices. RW-config (without traps):
