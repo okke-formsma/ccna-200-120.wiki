@@ -11,7 +11,7 @@
 10. `sh ip protocols` and `sh ipv6 protocols`
 
 # Review questions
-1. B, D
+1. B, D --- A B D size of routing table is also reason for maospf
 2. B
 3. B, D, E
 4. C
@@ -23,11 +23,11 @@
 10. C
 11. D
 12. B
-13. B, D, E
+13. B, D, E --- B D ASBR != ABR
 14. A, D, E, F
 15. C
 16. D
-17. C, D, F
-18. ?
+17. C, D, F --- A C D F dont forget the network statements
+18. ? --- BDG 
 19. A, D
-20. C
+20. C --- D Serial = 64 cost
