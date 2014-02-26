@@ -38,10 +38,47 @@
  
 ```
 R(config)#router eigrp 20
-R(config-router)#no auto-summary     ! important for troubleshooting
+R(config-router)#no auto-summary         ! otherwise summary to classful route
 R(config-router)#network 172.16.0.0
 R(config-router)#network 10.0.0.0
-R(config-router)#passive interface fa0/0
+R(config-router)#passive interface fa0/0 ! does not participate in eigrp
+R(config-router)#neighbor 172.16.10.1    ! explicit neighbor only uses unicast (no multicast)
+R(config-router)#maximum-paths 16        ! load balance over max 16 routes
+R(config-router)#variance 2              ! maximum cost *factor* between routes to load balance over
+                                         ! route with lowest will get more traffic (relative to cost)
+R(config-router)#metric weights 0 1 0 1 0 0 !default weights
+```
+
+```
+R#sh ip protocols
+R#sh ip eigrp topology
+R#sh ip eigrp neighbors
+R#sh ip eigrp interfaces
+R#sh ip eigrp traffic
+R#sh ip route
+R#sh ip route eigrp
 ```
  
- 
+## Troubleshooting
+* make sure the K values are identical and bandwidth and delay (default) are identical on routes
+* check with `sh ip eigrp topo` and `sh int`
+* `sh proto s0/0`
+* discontiguous networks?
+* ACLs on routing or interfaces?
+
+# EIGRPv6
+* MC FF02::A
+
+```
+R(config)#ipv6 unicast-routing
+R(config)#ipv6 router eigrp 10
+R(config-rtr)#router-id 1.1.1.1    ! required
+R(config-rtr)#no shutdown
+R(config)#int s0/0/0
+R(config-if)#ipv6 eigrp 10
+```
+
+```
+sh ipv6 protocols
+sh ipv6 eigrp topology
+```
