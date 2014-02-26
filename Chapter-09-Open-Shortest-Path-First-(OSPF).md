@@ -3,7 +3,7 @@
 * *Neighbor*: Routers connected to common network. 
 * *OSPF neighbor*: two neighbors with same Area ID, stub area flag, password, hello & dead intervals
 * *Adjacency*: Two routers that send each other updates
-* *Designated Router* (DR): ...
+* *Designated Router* (DR): master router on a broadcast network segment. Sends routing updates.
 
 ```
 R#config t
