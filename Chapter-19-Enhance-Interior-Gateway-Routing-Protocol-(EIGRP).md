@@ -28,3 +28,19 @@
 * *Update* contains route information. 
 * *Query* requests a specific route
 * *Reply* reponse to query
+
+## Route discovery and maintenance
+* Gossip protocol: routing by rumor
+* *Neighbor table*stores neighbor info & hello timers …
+* *Topology table* stores route advertisements
+* *Route table* stores current routes
+* problem: automatic summarization goes by default on classful boundaries (leading to trouble)
+ 
+```
+R(config)#router eigrp 20
+R(config-router)#no auto-summary     ! important for troubleshooting
+R(config-router)#network 172.16.0.0
+R(config-router)#network 10.0.0.0
+```
+ 
+ 
