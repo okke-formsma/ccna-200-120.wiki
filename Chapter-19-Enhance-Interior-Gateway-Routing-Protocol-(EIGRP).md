@@ -41,6 +41,7 @@ R(config)#router eigrp 20
 R(config-router)#no auto-summary     ! important for troubleshooting
 R(config-router)#network 172.16.0.0
 R(config-router)#network 10.0.0.0
+R(config-router)#passive interface fa0/0
 ```
  
  
