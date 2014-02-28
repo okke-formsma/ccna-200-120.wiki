@@ -13,8 +13,8 @@ OSI layers ("**A**ll **P**eople **Seem** to **N**eed **D**ata **P**rocessing")
 * Session   [http?]
 * Transport [tcp/udp]
 * Network   [routing / locations / addressing ]
-* Data Link [switches / photonic layer?]
-* Physical  [hubs]
+* Data Link [switches]
+* Physical  [photonic layer]
 
 Connection-oriented services (in the transport layer) support:
 * Virtual circuit established (three-way handshake)
